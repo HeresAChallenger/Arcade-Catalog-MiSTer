@@ -137,6 +137,8 @@ Arabian.mra	arabian	1983	year	mame	exact
 Arabian Fight.mra	arabfgt	1991	year	mame	exact
 Ark Area.mra	arkarea	1988	year	mame	exact
 Arkanoid (W).mra	arkanoid	1986	year	mame	exact
+Armed F (Japan) [MD].mra	armedf	1988	year	mame	exact
+Armed Police Batrider (Europe) (Fri Feb 13 1998) [MD].mra	batrider	1998	year	mame	exact
 Armor Attack.mra	armora	1980	year	mame	exact
 Armored Car.mra	armorcar	1981	year	mame	exact
 ASO.mra	aso	1985	year	mame	exact
@@ -164,6 +166,8 @@ BankPanic.mra	bankp	1984	year	mame	exact
 Barrier.mra	barrier	1979	year	mame	exact
 Batman.mra	batman	1991	year	mame	exact
 Batman Forever (JUE 960507 V1.000).mra	batmanfr	1996	year	mame	exact
+Battle Bakraid - Unlimited Version (USA) (Tue Jun 8 1999) [MD].mra	bbakraid	1999	year	mame	exact
+Battle Garegga (Europe - USA - Japan - Asia) (Sat Feb 3 1996) [MD].mra	bgaregga	1996	year	mame	exact
 Battle K-Road.mra	btlkroad	1994	year	mame	exact
 Battle of Atlantis.mra	atlantis2	1981	year	mame	exact
 Battle Zone rev 2.mra	bzone	1980	year	mame	exact
@@ -241,6 +245,7 @@ Crater Raider.mra	crater	1984	year	mame	exact
 Crayon Shinchan Orato Asobo (Japan).mra	qcrayon2	1993	year	mame	exact
 Crazy Balloon.mra	crbaloon	1980	year	mame	exact
 Crazy Climber.mra	cclimber	1980	year	mame	exact
+Crazy Climber 2 (Japan) [MD].mra	cclimbr2	1988	year	mame	exact
 Crazy Kong (Kyoei).mra	ckong	1981	year	mame	exact
 Crazy Kong Part II (Set 1).mra	ckongpt2	1981	year	mame	exact
 Crude Buster (World FX version).mra	cbuster	1990	year	mame	exact
@@ -422,6 +427,7 @@ Kick.mra	kick	1981	year	mame	exact
 Kick And Run.mra	kicknrun	1986	year	mame	exact
 Kid Niki - Radical Ninja (W).mra	kidniki	1986	year	mame	exact
 King and Balloon (US).mra	kingball	1980	year	mame	exact
+Kingdom Grandprix [MD].mra	kingdmgp	1994	year	mame	exact
 Klax.mra	klax	1990	year	mame	exact
 Knights of Valour 2 (ver. 107).mra	kov2	2000	year	mame	exact
 Knights of Valour Super Heroes (ver. 104, CN).mra	kovsh	1999	year	mame	exact
@@ -429,6 +435,7 @@ Kokontouzai Eto Monogatari (Japan).mra	eto	1994	year	mame	exact
 Konek Gorbunok.mra	konek	1988	year	mra-fallback	fallback
 Kot-Rybolov.mra	kot	1988	year	mra-fallback	fallback
 Kozmik Krooz'r.mra	kroozr	1982	year	mame	exact
+Kozure Ookami (Japan) [MD].mra	kozure	1987	year	mame	exact
 Kram.mra	kram	1982	year	mame	exact
 Kung-Fu Master (W).mra	kungfum	1984	year	mame	exact
 Kurukuru Fever.mra	kurufev	2003	year	mame	exact
@@ -437,6 +444,7 @@ Laguna Racer.mra	lagunar	1977	year	mame	exact
 Last Survivor.mra	lastsurv	1989	year	mame	exact
 Legend.mra	legend	1986	year	mame	exact
 Legend of Hero Tonma (Japan).mra	lohtj	1989	year	mame	exact
+Legion - Spinner-87 (World ver 2.03) [MD].mra	legion	1987	year	mame	exact
 Legionnaire (World).mra	legionna	1992	year	mame	exact
 Lethal Thunder (World).mra	lethalth	1991	year	mame	exact
 Line of Fire (World).mra	loffire	1989	year	mame	exact
@@ -652,6 +660,7 @@ Silver Land.mra	silvland	1981	year	mame	exact
 Sinistar.mra	sinistar	1982	year	mame	exact
 Skater (DECO).mra	cskater	1983	year	mame	exact
 SkullXBones.mra	skullxbo	1989	year	mame	exact
+Sky Robo [MD].mra	skyrobo	1989	year	mame	exact
 Sky Skipper.mra	skyskipr	1981	year	mame	exact
 Sky Smasher.mra	skysmash	1990	year	mame	exact
 Slap Shooter.mra	slapshtr	1986	year	mame	exact
@@ -664,6 +673,7 @@ Solar Fox.mra	solarfox	1981	year	mame	exact
 Solitary Fighter (World).mra	solfigtr	1991	year	mame	exact
 Solomon's Key.mra	solomon	1986	year	mame	exact
 SonSon.mra	sonson	1984	year	mame	exact
+Sorcer Striker [MD].mra	sstriker	1993	year	mame	exact
 Soukyugurentai - Terra Diver (JUET 960821 V1.000).mra	sokyugrt	1996	year	mame	exact
 Space Ace.mra	spaceace	1983	year	mame	exact
 Space Bomber (ver. B).mra	sbomber	1998	year	mame	exact
@@ -750,6 +760,7 @@ Tecmo World Cup '98 (JUET 980410 V1.000).mra	twcup98	1998	year	mame	exact
 TeddyBoy Blues (315-5115, New Ver).mra	teddybb	1985	year	mame	exact
 Tempest.mra	tempest	1980	year	mame	exact
 Tengai (World).mra	tengai	1996	year	mame	exact
+Terra Force [MD].mra	terraf	1987	year	mame	exact
 Terranean (DECO).mra	cterrani	1981	year	mame	exact
 Tetris.mra	atetris	1988	year	mame	exact
 Tetris (Japan, System E).mra	tetrisse	1988	year	mame	exact
@@ -873,6 +884,7 @@ Guerrilla War (FF, SNK, 1987).mra	gwar	1987	year	mame	exact
 Hammer Boy (FF, Dinamic-Inder, 1990).mra	hamboy	1990	year	mame	exact
 Hole Land (FF, Tecfri, 1984).mra	holeland	1984	year	mame	exact
 Hot Chase (FF, Konami, 1988).mra	hotchase	1988	year	mame	exact
+Jet Wave (FF, Konami, 1996).mra	jetwave	1996	year	mame	exact
 Konami GT (FF, Konami, 1985).mra	konamigt	1985	year	mame	exact
 Martial Champion (FF ver EAB).mra	mtlchamp	1993	year	mame	exact
 Mechanized Attack (FF, SNK, 1989).mra	mechatt	1989	year	mame	exact
@@ -883,6 +895,7 @@ Operation Thunder Hurricane CRT 480i (FF, Konami, 1997).mra	thunderh	1997	year	m
 Operation Thunder Hurricane (FF, Konami, 1997).mra	thunderh	1997	year	mame	exact
 Operation Wolf (FF, World, rev 2, set 1).mra	opwolf	1987	year	mame	exact
 Over Drive (FF, Konami, 1990).mra	overdriv	1990	year	mame	exact
+Phelios (FF, Namco, 1988).mra	phelios	1988	year	mame	exact
 Sauro (FF, Tecfri, 1987).mra	sauro	1987	year	mame	exact
 Shadow Force (FF, Technos, 1993).mra	shadfrce	1993	year	mame	exact
 Solar Assault CRT 480i (FF, Konami, 1997).mra	slrasslt	1997	year	mame	exact
