@@ -1,7 +1,7 @@
 Arcade Catalog - auditoria de anos
 =================================
-MRAs:                     1218
-MAME exato:               1194
+MRAs:                     1246
+MAME exato:               1222
 MAME estimado (YYYY?):     1
 Fallback do MRA:           19
 Sem ano aplicavel:         3
