@@ -1,13 +1,20 @@
 filename	setname	year	status	source	confidence
 1941 - Counter Attack (World 900227) [CoC].mra	1941	1990	year	mame	exact
+1944 - The Loop Master (Europe 000620) [CoC].mra	1944	2000	year	mame	exact
+19XX - The War Against Destiny (Europe 960104) [CoC].mra	19xx	1996	year	mame	exact
 Adventure Quiz Capcom World 2 (Japan 920611) [CoC].mra	cworld2j	1992	year	mame	exact
+Alien vs. Predator (Europe 940520) [CoC].mra	avsp	1994	year	mame	exact
 Armed F (Japan).mra	armedf	1988	year	mame	exact
 Armed Police Batrider (Japan, B Version) (Fri Feb 13 1998).mra	batriderj	1998	year	mame	exact
+Armored Warriors (Europe 941024) [CoC].mra	armwar	1994	year	mame	exact
 Battle Bakraid - Unlimited Version (Japan) (Tue Jun 8 1999).mra	bbakraidj	1999	year	mame	exact
+Battle Circuit (Europe 970319) [CoC].mra	batcir	1997	year	mame	exact
 Battle Garegga (Europe - USA - Japan - Asia) (Sat Feb 3 1996).mra	bgaregga	1996	year	mame	exact
 Black Heart.mra	blkheart	1991	year	mame	exact
 Boogie Wings (USA, v1.7, 92.12.14).mra	boogwingu	1992	year	mame	exact
 Bubble Bobble (Japan, Ver 0.1) [CoC].mra	bublbobl	1986	year	mame	exact
+Cadillacs and Dinosaurs (World 930201) [CoC].mra	dino	1993	year	mame	exact
+Capcom Sports Club (Europe 971017) [CoC].mra	csclub	1997	year	mame	exact
 Captain America and The Avengers (US, Rev 1.9).mra	captavenu	1991	year	mame	exact
 Captain Commando (World 911202) [CoC].mra	captcomm	1991	year	mame	exact
 Carrier Air Wing (World 901012) [CoC].mra	cawing	1990	year	mame	exact
@@ -16,23 +23,33 @@ Chouji Meikyuu Legion (Japan ver 1.05, set 2).mra	legionj2	1987	year	mame	exact
 Cobra-Command (World, Rev. 5).mra	cobracom	1988	year	mame	exact
 Crazy Climber 2 (Japan).mra	cclimbr2	1988	year	mame	exact
 Crude Buster (World, FX version).mra	cbuster	1990	year	mame	exact
+Cyberbots - Fullmetal Madness (Europe 950424) [CoC].mra	cybots	1995	year	mame	exact
 Dark Seal (World, Rev. 3).mra	darkseal	1990	year	mame	exact
+Darkstalkers - The Night Warriors (Europe 940705) [CoC].mra	dstlk	1994	year	mame	exact
 Demon's World - Horror Story (Set 3).mra	demonwld2	1989	year	mame	exact
 Diet Go Go (Europe, Set 1).mra	dietgo	1992	year	mame	exact
+Dimahoo (Europe 000121) [CoC].mra	dimahoo	2000	year	mame	exact
 Double Wings (Asia).mra	dblewingb	1994	year	mame	exact
+Dungeons & Dragons - Shadow over Mystara (Europe 960619) [CoC].mra	ddsom	1996	year	mame	exact
+Dungeons & Dragons - Tower of Doom (Europe 940412) [CoC].mra	ddtod	1993	year	mame	exact
 Dynasty Wars (USA, B-Board 89624B) [CoC].mra	dynwar	1989	year	mame	exact
+Eco Fighters (World 931203) [CoC].mra	ecofghtr	1993	year	mame	exact
 Final Fight (World, Set 1) [CoC].mra	ffight	1989	year	mame	exact
 Forgotten Worlds (World, New) [CoC].mra	forgottn	1988	year	mame	exact
 G.I. Joe (World, EAB).mra	gijoe	1992	year	mame	exact
 Gang Wars.mra	gangwars	1989	year	mame	exact
 Ghouls'n Ghosts (World) [CoC].mra	ghouls	1988	year	mame	exact
+Giga Wing (USA 990222) [CoC].mra	gigawing	1999	year	mame	exact
 Hachoo.mra	hachoo	1989	year	mame	exact
 Hellfire (2P Set).mra	hellfire	1989	year	mame	exact
 Hishou Zame (Japan).mra	hishouza	1987	year	mame	exact
+Hyper Street Fighter II - The Anniversary Edition (USA 040202) [CoC].mra	hsf2	2004	year	mame	exact
 Iga Ninjyutsuden (Japan).mra	iganinju	1988	year	mame	exact
 Ikari III - The Rescue (World Version 1, 8-Way Joystick).mra	ikari3	1989	year	mame	exact
 In Your Face (US, Prototype).mra	inyourfa	1991	year	mame	exact
+Janpai Puzzle Choukou (Japan 010820) [CoC].mra	choko	2001	year	mame	exact
 Jitsuryoku!! Pro Yakyuu (Japan).mra	jitsupro	1989	year	mame	exact
+Jyangokushi - Haoh no Saihai (Japan 990527) [CoC].mra	jyangoku	1999	year	mame	exact
 Kid no Hore Hore Daisakusen.mra	horekid	1987	year	mame	exact
 KiKi KaiKai (Japan).mra	kikikai	1986	year	mame	exact
 Knights of the Round (World 911127) [CoC].mra	knights	1991	year	mame	exact
@@ -41,14 +58,22 @@ Kyukyoku Tiger (Japan, 2P Co-Op).mra	ktiger	1989	year	mame	exact
 Magic Sword - Heroic Fantasy (World 900725) [CoC].mra	msword	1990	year	mame	exact
 Mahou Daisakusen (Japan).mra	mahoudai	1993	year	mame	exact
 Mania Challenge (Set 1).mra	maniach	1986	year	mame	exact
+Mars Matrix - Hyper Solid Shooting (USA 000412) [CoC].mra	mmatrix	2000	year	mame	exact
+Marvel Super Heroes (Europe 951024) [CoC].mra	msh	1995	year	mame	exact
+Marvel Super Heroes Vs. Street Fighter (Europe 970625) [CoC].mra	mshvsf	1997	year	mame	exact
+Marvel Vs. Capcom - Clash of Super Heroes (Europe 980123) [CoC].mra	mvsc	1998	year	mame	exact
 Mat Mania.mra	matmania	1985	year	mame	exact
 Mega Man - The Power Battle (CPS1, USA 951006) [CoC].mra	megaman	1995	year	mame	exact
+Mega Man 2 - The Power Fighters (USA 960708) [CoC].mra	megaman2	1996	year	mame	exact
 Mega Twins (World 900619) [CoC].mra	mtwins	1990	year	mame	exact
 Mercs (World 900302) [CoC].mra	mercs	1990	year	mame	exact
 Metamorphic Force (World, EAA).mra	metamrph	1993	year	mame	exact
+Mighty! Pang (Europe 001010) [CoC].mra	mpang	2000	year	mame	exact
+Muscle Bomber Duo - Ultimate Team Battle (World 931206) [CoC].mra	mbombrd	1993	year	mame	exact
 Mutant Fighter (World, Ver. EM-5).mra	mutantf	1991	year	mame	exact
 Mystic Warriors (World, EAA).mra	mystwarr	1993	year	mame	exact
 Nemo (World 901130) [CoC].mra	nemo	1990	year	mame	exact
+Night Warriors - Darkstalkers' Revenge (Europe 950316) [CoC].mra	nwarr	1995	year	mame	exact
 Nitro Ball (World, Set 1).mra	nitrobal	1992	year	mame	exact
 Out Zone.mra	outzone	1990	year	mame	exact
 P-47 - The Freedom Fighter (Japan).mra	p47j	1988	year	mame	exact
@@ -59,16 +84,21 @@ Pipi & Bibis - Whoopee!! (Z80 sound cpu, set 1).mra	pipibibs	1991	year	mame	exac
 Plus Alpha.mra	plusalph	1989	year	mame	exact
 Pnickies (Japan 940608) [CoC].mra	pnickj	1994	year	mame	exact
 Prehistoric Isle in 1930 (World).mra	prehisle	1989	year	mame	exact
+Progear (Europe 010117) [CoC].mra	progear	2001	year	mame	exact
 Psycho-Nics Oscar (World).mra	oscar	1987	year	mame	exact
+Puzz Loop 2 (Europe 010302) [CoC].mra	pzloop2	2001	year	mame	exact
 Quiz & Dragons - Capcom Quiz Game (USA 920701) [CoC].mra	qad	1992	year	mame	exact
+Quiz Nanairo Dreams - Nijiirochou no Kiseki (Japan 960826) [CoC].mra	qndream	1996	year	mame	exact
 Quiz Tonosama no Yabou 2 - Zenkoku-ban (Japan 950123) [CoC].mra	qtono2j	1995	year	mame	exact
 Rally Bike - Dash Yarou.mra	rallybik	1988	year	mame	exact
+Ring of Destruction - Slammasters II (Europe 940902) [CoC].mra	ringdest	1994	year	mame	exact
 Robocop 2 (USA, v0.10).mra	robocop2u	1991	year	mame	exact
 Rod-Land (World, Set 1).mra	rodland	1990	year	mame	exact
 Rohga - Armor Force (World, v5.0).mra	rohga	1991	year	mame	exact
 Saint Dragon (Set 1).mra	stdragon	1989	year	mame	exact
 Same! Same! Same! (2P Set).mra	samesame2	1989	year	mame	exact
 SAR - Search And Rescue (World).mra	searchar	1989	year	mame	exact
+Saturday Night Slam Masters (World 930713) [CoC].mra	slammast	1993	year	mame	exact
 Sei Senshi Amatelass.mra	amatelas	1986	year	mame	exact
 Shippu Mahou Daisakusen (Japan).mra	shippumd	1994	year	mame	exact
 Sky Adventure (World).mra	skyadvnt	1989	year	mame	exact
@@ -76,12 +106,20 @@ Sky Soldiers (US).mra	skysoldr	1988	year	mame	exact
 Snow Bros. - Nick & Tom (Japan).mra	snowbrosj	1990	year	mame	exact
 Snow Bros. 2 - With New Elves - Otenki Paradise (Hanafram).mra	snowbro2	1994	year	mame	exact
 Soldam.mra	soldam	1992	year	mame	exact
+Street Fighter Alpha - Warriors' Dreams (Europe 950727) [CoC].mra	sfa	1995	year	mame	exact
+Street Fighter Alpha 2 (Europe 960229) [CoC].mra	sfa2	1996	year	mame	exact
+Street Fighter Alpha 3 (Europe 980904) [CoC].mra	sfa3	1998	year	mame	exact
 Street Fighter II - Champion Edition (World 920513) [CoC].mra	sf2ce	1992	year	mame	exact
 Street Fighter II - Hyper Fighting (World 921209) [CoC].mra	sf2hf	1992	year	mame	exact
 Street Fighter II - The World Warrior (World 910522) [CoC].mra	sf2	1991	year	mame	exact
+Street Fighter Zero 2 Alpha (Asia 960826) [CoC].mra	sfz2al	1996	year	mame	exact
 Street Smart (US Version 2).mra	streetsm	1989	year	mame	exact
 Strider (USA, B-Board 89624B-2) [CoC].mra	strider	1989	year	mame	exact
 Super Burger Time (World, Set 1).mra	supbtime	1990	year	mame	exact
+Super Gem Fighter - Mini Mix (USA 970904) [CoC].mra	sgemf	1997	year	mame	exact
+Super Puzzle Fighter II Turbo (Europe 960529) [CoC].mra	spf2t	1996	year	mame	exact
+Super Street Fighter II - The New Challengers (World 931005) [CoC].mra	ssf2	1993	year	mame	exact
+Super Street Fighter II Turbo (World 940223) [CoC].mra	ssf2t	1994	year	mame	exact
 Tatakae! Big Fighter (Japan).mra	bigfghtr	1989	year	mame	exact
 Teenage Mutant Ninja Turtles - Turtles in Time (4 Players Ver. UAA).mra	tmnt2	1991	year	mame	exact
 Teki Paki.mra	tekipaki	1991	year	mame	exact
@@ -93,6 +131,7 @@ The Legend of Kage (Rev 2) [CoC].mra	lkage	1984	year	mame	exact
 The Lord of King (Japan).mra	lordofk	1989	year	mame	exact
 The Lost Castle In Darkmist [CoC].mra	darkmist	1986	year	mame	exact
 The Next Space (Japan).mra	tnextspcj	1989	year	mame	exact
+The Punisher (World 930422) [CoC].mra	punisher	1993	year	mame	exact
 Three Wonders (World 910520) [CoC].mra	3wonders	1991	year	mame	exact
 Thunder Dragon (8th Jan. 1992).mra	tdragon	1991	year	mame	exact
 Thunder Zone (World, Rev 1).mra	thndzone	1991	year	mame	exact
@@ -101,18 +140,25 @@ Truxton - Tatsujin.mra	truxton	1988	year	mame	exact
 Truxton II - Tatsujin Oh.mra	truxton2	1992	year	mame	exact
 Tumble Pop (World).mra	tumblep	1991	year	mame	exact
 U.N. Squadron (USA) [CoC].mra	unsquad	1989	year	mame	exact
+Vampire Hunter 2 - Darkstalkers Revenge (Japan 970929) [CoC].mra	vhunt2	1997	year	mame	exact
+Vampire Savior - The Lord of Vampire (Europe 970519) [CoC].mra	vsav	1997	year	mame	exact
+Vampire Savior 2 - The Lord of Vampire (Japan 970913) [CoC].mra	vsav2	1997	year	mame	exact
 Vapor Trail - Hyper Offence Formation (World, Rev. 1).mra	vaportra	1989	year	mame	exact
 Varth - Operation Thunderstorm (World 920714) [CoC].mra	varth	1992	year	mame	exact
 Vimana (Japan).mra	vimanaj	1991	year	mame	exact
 Wardner (World).mra	wardner	1987	year	mame	exact
+Warriors of Fate (World 921031) [CoC].mra	wof	1992	year	mame	exact
 Willow (World) [CoC].mra	willow	1989	year	mame	exact
 Wizard Fire (World, v2.1).mra	wizdfire	1992	year	mame	exact
+X-Men - Children of the Atom (Europe 950331) [CoC].mra	xmcota	1994	year	mame	exact
+X-Men Vs. Street Fighter (Europe 961004) [CoC].mra	xmvsf	1996	year	mame	exact
 Zero Wing (2P Set).mra	zerowing	1989	year	mame	exact
 10-Yard Fight (World, set 1).mra	10yard	1983	year	mame	exact
 280Z-ZZAP (US).mra	280zzzap	1976	year	mame	exact
 4D Warriors (315-5162).mra	4dwarrio	1985	year	mame	exact
 720 Degrees (rev 4).mra	720	1986	year	mame	exact
 A.B. Cop (World).mra	abcop	1990	year	mame	exact
+Acrobat Mission [MD].mra	acrobatm	1991	year	mame	exact
 Act-Fancer Cybernetick Hyper Weapon (World revision 3).mra	actfancr	1989	year	mame	exact
 Adventure Canoe.mra	adcanoe	1982	year	mame	exact
 After Burner II.mra	aburner2	1987	year	mame	exact
@@ -120,6 +166,7 @@ After Burner (Ver 1.32).mra	aburner	1987	year	mame	exact
 Agent Super Bond (Super Cobra conversion, not encrypted).mra	superbona	1984	year	mame	exact
 Ah Eikou no Koshien (Japan).mra	koshien	1990	year	mame	exact
 Air Assault (World).mra	airass	1993	year	mame	exact
+Air Attack (set 1) [MD].mra	airattck	1996	year	mame	exact
 Air Duel (World, M72 hardware).mra	airduelm72	1990	year	mame	exact
 Air Gallet (Europe).mra	agallet	1996	year	mame	exact
 Air Rescue.mra	arescue	1992	year	mame	exact
@@ -136,6 +183,7 @@ Anteater.mra	anteater	1982	year	mame	exact
 APB - All Points Bulletin (rev 7).mra	apb	1987	year	mame	exact
 Arabian.mra	arabian	1983	year	mame	exact
 Arabian Fight.mra	arabfgt	1991	year	mame	exact
+Arcadia (NMK) [MD].mra	arcadian	1994	year	mame	exact
 Ark Area.mra	arkarea	1988	year	mame	exact
 Arkanoid (W).mra	arkanoid	1986	year	mame	exact
 Armed F (Japan) [MD].mra	armedf	1988	year	mame	exact
@@ -174,9 +222,11 @@ Battle of Atlantis.mra	atlantis2	1981	year	mame	exact
 Battle Zone rev 2.mra	bzone	1980	year	mame	exact
 Berzerk.mra	berzerk	1980	year	mame	exact
 Billiard.mra	bilyard	1988	year	mra-fallback	fallback
+Bio-ship Paladin [MD].mra	bioship	1990	year	mame	exact
 Bio Attack.mra	bioatack	1983	year	mame	exact
 Birdiy.mra	birdiy	1983	year	mame	exact
 Bishoujo Senshi Sailor Moon (Version 95-03-22B, Japan).mra	sailormn	1995	year	mame	exact
+Black Heart [MD].mra	blkheart	1991	year	mame	exact
 Black Hole.mra	blkhole	1981	year	mame	exact
 Black Widow.mra	bwidow	1982	year	mame	exact
 Blade Master (World).mra	bmaster	1991	year	mame	exact
@@ -191,6 +241,7 @@ Blue Shark.mra	blueshrk	1978	year	mame	exact
 Bomb Jack.mra	bombjack	1984	year	mame	exact
 Bomber Man - Dyna Blaster.mra	dynablst	1991	year	mame	exact
 Bomber Man World - New Dyna Blaster - Global Quest.mra	bbmanw	1992	year	mame	exact
+Bombjack Twin (set 1) [MD].mra	bjtwin	1993	year	mame	exact
 Bonze Adventure (World, rev 1).mra	bonzeadv	1988	year	mame	exact
 Boogie Wings (Euro v1.5, 92.12.07).mra	boogwing	1992	year	mame	exact
 Boot Hill.mra	boothill	1977	year	mame	exact
@@ -200,6 +251,7 @@ Boulder Dash (DECO).mra	cbdash	1985	year	mame	exact
 Bradley Trainer.mra	bradley	1980	year	mame	exact
 Breakout (TTL).mra	breakout	1976	year	mame	exact
 Brute Force.mra	brutforc	1991	year	mame	exact
+Bubble 2000 [MD].mra	bubl2000	1998	year	mame	exact
 Bubbles.mra	bubbles	1982	year	mame	exact
 Buck Rogers Planet of Zoom (not encrypted, set 1).mra	buckrogn	1982	year	mame	exact
 Bull Fight (315-5056).mra	bullfgt	1984	year	mame	exact
@@ -236,6 +288,7 @@ Computer Space.mra		1971	year	mra-fallback	fallback
 Congo Bongo.mra	congo	1983	year	mame	exact
 Cosmic Alien.mra	cosmica	1979	year	mame	exact
 Cosmic Avenger.mra	cavenger	1981	year	mame	exact
+Cosmic Cop (World).mra	cosmccop	1991	year	mame	exact
 Cosmic Guerilla.mra	cosmicg	1979	year	mame	exact
 Cosmo.mra	cosmo	1979	year	mame	exact
 Cosmo Police Galivan (12-26-1985).mra	galivan	1985	year	mame	exact
@@ -281,6 +334,7 @@ DoDonPachi II - Bee Storm (World, ver. 102).mra	ddp2	2001	year	mame	exact
 DoDonPachi III (World, 2002.05.15 Master Ver).mra	ddp3	2002	year	mame	exact
 DoDonPachi (World, 1997 2-5 Master Ver.).mra	ddonpach	1997	year	mame	exact
 Dog Fight.mra	dogfight	1983	year	mame	exact
+Dolmen [MD].mra	dolmen	1995	year	mame	exact
 Domino Man.mra	domino	1982	year	mame	exact
 Dominos.mra	dominos	1977	year	mame	exact
 Don Doko Don (World, rev 1).mra	dondokod	1989	year	mame	exact
@@ -371,6 +425,7 @@ Grobda (W, New Ver.).mra	grobda	1984	year	mame	exact
 Groove on Fight - Gouketsuji Ichizoku 3 (J 970416 V1.001).mra	groovef	1997	year	mame	exact
 Growl (World, Rev 1).mra	growl	1990	year	mame	exact
 Guardian Force (JUET 980318 V0.105).mra	grdforce	1998	year	mame	exact
+Guardian Storm (horizontal, not encrypted) [MD].mra	grdnstrm	1998	year	mame	exact
 Guardians (Denjin Makai II).mra	grdians	1995	year	mame	exact
 Gulf War II (set 1).mra	gulfwar2	1991	year	mame	exact
 Gun Fight.mra	gunfight	1975	year	mame	exact
@@ -380,11 +435,13 @@ Gunbarich.mra	gnbarich	2001	year	mame	exact
 Gunbird 2 (set 1).mra	gunbird2	1998	year	mame	exact
 Gunbird (World).mra	gunbird	1994	year	mame	exact
 Gunforce - Battle Fire Engulfed Terror Island (World).mra	gunforce	1991	year	mame	exact
+GunNail (28th May. 1992) [MD].mra	gunnail	1993	year	mame	exact
 Guts n' Glory (prototype).mra	guts	1989	year	mame	exact
 Guwange (Japan, 1999 6-24 Master Ver 16-55).mra	guwange	1999	year	mame	exact
 Gyakuten!! Puzzle Bancho (Japan, set 1).mra	pbancho	1996	year	mame	exact
 Gyrodine.mra	gyrodine	1984	year	mame	exact
 Gyruss.mra	gyruss	1983	year	mame	exact
+Hacha Mecha Fighter (19th Sep. 1991, protected, set 1) [MD].mra	hachamf	1991	year	mame	exact
 Hachoo! (World, set 1) [MD].mra	hachoo	1989	year	mame	exact
 Hammerin' Harry (US, M84 hardware).mra	hharryu	1990	year	mame	exact
 Hanabi de Doon! - Don-chan Puzzle.mra	doncdoon	2003	year	mame	exact
@@ -428,11 +485,14 @@ Juno First.mra	junofrst	1983	year	mame	exact
 Jurassic Park.mra	jpark	1993	year	mame	exact
 Kangaroo.mra	kangaroo	1982	year	mame	exact
 Karaoke Quiz Intro Don Don! (J 960213 V1.000).mra	introdon	1996	year	mame	exact
+Ken-Go (World).mra	kengo	1991	year	mame	exact
 Ketsui - Kizuna Jigoku Tachi (2003.01.01. Master Ver.).mra	ket	2002	year	mame	exact
 Kick.mra	kick	1981	year	mame	exact
 Kick And Run.mra	kicknrun	1986	year	mame	exact
 Kid Niki - Radical Ninja (W).mra	kidniki	1986	year	mame	exact
 Kid no Hore Hore Daisakusen [MD].mra	horekid	1987	year	mame	exact
+Killer Instinct 2 (v1.4).mra	kinst2	1996	year	mame	exact
+Killer Instinct (v1.5d).mra	kinst	1994	year	mame	exact
 King and Balloon (US).mra	kingball	1980	year	mame	exact
 Kingdom Grandprix [MD].mra	kingdmgp	1994	year	mame	exact
 Klax.mra	klax	1990	year	mame	exact
@@ -441,6 +501,7 @@ Knights of Valour Super Heroes (ver. 104, CN).mra	kovsh	1999	year	mame	exact
 Kokontouzai Eto Monogatari (Japan).mra	eto	1994	year	mame	exact
 Konek Gorbunok.mra	konek	1988	year	mra-fallback	fallback
 Kot-Rybolov.mra	kot	1988	year	mra-fallback	fallback
+Koutetsu Yousai Strahl (World) [MD].mra	strahl	1992	year	mame	exact
 Kozmik Krooz'r.mra	kroozr	1982	year	mame	exact
 Kozure Ookami (Japan) [MD].mra	kozure	1987	year	mame	exact
 Kram.mra	kram	1982	year	mame	exact
@@ -477,7 +538,9 @@ Mahjong G-Taste.mra	mjgtaste	2002	year	mame	exact
 Mahjong Hot Gimmick Integral (Japan).mra	hotgmcki	2001	year	mame	exact
 Major Havoc.mra	mhavoc	1983	year	mame	exact
 Major Title 2 (World, set 1).mra	majtitl2	1992	year	mame	exact
+Mang-Chi [MD].mra	mangchi	2000	year	mame	exact
 Manhattan (Japan) (DECO).mra	cmanhat	1981	year	mame	exact
+Many Block [MD].mra	manybloc	1991	year	mame	exact
 Mappy (US).mra	mappy	1983	year	mame	exact
 Marble Madness II (prototype).mra	marblmd2	1991	year	mame	exact
 Marble Madness (set 5 - LSI).mra	marble5	1984	year	mame	exact
@@ -531,6 +594,7 @@ Ninja Spirit (Japan).mra	nspiritj	1988	year	mame	exact
 Ninjakun.mra	ninjakun	1984	year	mame	exact
 Ninjakun Majou No Bouken.mra	ninjakun	1984	year	mame	exact
 No Mans Land.mra	nomnlnd	1980	year	mame	exact
+Nouryoku Koujou Iinkai [MD].mra	nouryoku	1995	year	mame	exact
 Nova 2001.mra	nova2001	1983	year	mame	exact
 Number Crash.mra	numcrash	1983	year	mame	exact
 Ocean To Ocean (DECO).mra	cocean6b	1981	year	mame	exact
@@ -579,10 +643,12 @@ Pong (Rev E).mra	pong	1972	year	mame	exact
 Ponpoko.mra	ponpoko	1982	year	mame	exact
 Pooyan.mra	pooyan	1982	year	mame	exact
 Pop Flamer (Bootleg conversion).mra	popflamn	1982	year	mra-fallback	fallback
+Pop's Pop's [MD].mra	popspops	1999	year	mame	exact
 Popeye (Rev D).mra	popeye	1982	year	mame	exact
 Port Man (bootleg on Moon Cresta hardware).mra	porter	1982	year	mame	exact
 Power Drive.mra	powerdrv	1986	year	mame	exact
 Power Instinct 2 (US, Ver. 94.04.08, set 1).mra	pwrinst2	1994	year	mame	exact
+Power Instinct (USA) [MD].mra	powerins	1993	year	mame	exact
 Prehistoric Isle in 1930 (World) [MD].mra	prehisle	1989	year	mame	exact
 Primal Rage (version 2.3, Jan 1995).mra	primrage	1994	year	mame	exact
 Princess Clara Daisakusen (J 960910 V1.000).mra	prikura	1996	year	mame	exact
@@ -597,6 +663,7 @@ Puyo Puyo Sun (J 961115 V0.001).mra	puyosun	1996	year	mame	exact
 Puzzle & Action- Sando-R (J 951114 V1.000).mra	sandor	1995	year	mame	exact
 Puzzle Star (ver. 100MG, WORLD).mra	puzlstar	1999	year	mame	exact
 Puzzle Uo Poko (World).mra	uopoko	1998	year	mame	exact
+Puzzle World [MD].mra	puzlwrld	1996	year	mame	exact
 Puzzli 2 (ver. 100, WORLD).mra	puzzli2	1999	year	mame	exact
 Q'bert (US, Set 1).mra	qbert	1982	year	mame	exact
 QBert Qubes.mra	qbertqub	1983	year	mame	exact
@@ -644,7 +711,9 @@ Rootin' Tootin' (DECO).mra	clapapa2	1983	year	mame	exact
 Rush'n Attack - Green Beret.mra	gberet	1985	year	mame	exact
 Rygar.mra	rygar	1986	year	mame	exact
 S.O.S..mra	sosterm	1988	year	mra-fallback	fallback
+S.S. Mission [MD].mra	ssmissin	1992	year	mame	exact
 S.V.G. - Spectral vs Generation (ver. 200).mra	svg	2005	year	mame	exact
+Saboten Bombers (set 1) [MD].mra	sabotenb	1992	year	mame	exact
 Saint Dragon (set 1) [MD].mra	stdragon	1989	year	mame	exact
 Salamander (version D).mra	salamand	1986	year	mame	exact
 Samurai Aces (World).mra	samuraia	1993	year	mame	exact
@@ -714,6 +783,7 @@ Space Wars.mra	spacewar	1977	year	mame	exact
 Space Zap.mra	spacezap	1980	year	mame	exact
 Spatter (315-5xxx).mra	spatter	1984	year	mame	exact
 Spectar.mra	spectar	1980	year	mame	exact
+Spectrum 2000 (vertical, Korea) [MD].mra	spec2k	2000	year	mame	exact
 Speed Coin.mra	spdcoin	1984	year	mame	exact
 Spelunker.mra	spelunkr	1985	year	mame	exact
 Spelunker II - 23 no Kagi (JP).mra	spelunk2	1986	year	mame	exact
@@ -724,6 +794,7 @@ Sprint 2.mra	sprint2	1976	year	mame	exact
 Spy Hunter.mra	spyhunt	1983	year	mame	exact
 Squash.mra	squaitsa	1984	year	mame	exact
 SRD Mission.mra	srdmissn	1986	year	mame	exact
+Stagger I (Japan) [MD].mra	stagger1	1998	year	mame	exact
 Star Castle.mra	starcas	1980	year	mame	exact
 Star Force.mra	starforc	1984	year	mame	exact
 Star Guards.mra	stargrds	1987	year	mame	exact
@@ -756,6 +827,8 @@ Super Monaco GP (World, Rev B).mra	smgp	1989	year	mame	exact
 Super Pac-Man.mra	superpac	1982	year	mame	exact
 Super Real Mahjong VS (Rev A).mra	srmvs	1999	year	mame	exact
 Super Space Invaders '91 (World, revised code, Rev 1).mra	ssi	1990	year	mame	exact
+Super Spacefortress Macross - Chou-Jikuu Yousai Macross [MD].mra	macross	1992	year	mame	exact
+Super Spacefortress Macross II - Chou-Jikuu Yousai Macross II [MD].mra	macross2	1993	year	mame	exact
 Super Sprint (rev 4).mra	ssprint	1986	year	mame	exact
 Super Visual Football - European Sega Cup.mra	svf	1994	year	mame	exact
 Super Xevious.mra	sxevious	1984	year	mame	exact
@@ -777,6 +850,7 @@ Tank Battalion.mra	tankbatt	1980	year	mame	exact
 Tank II.mra	tankii	1975	year	mame	exact
 Tapper (Budweiser, 840127).mra	tapper	1983	year	mame	exact
 TARG.mra	targ	1980	year	mame	exact
+Task Force Harrier [MD].mra	tharrier	1989	year	mame	exact
 Tattoo Assassins (US prototype).mra	tattass	1994	year	mame	exact
 Tazz-Mania (Set 1).mra	tazmania	1982	year	mame	exact
 Tecmo World Cup '98 (JUET 980410 V1.000).mra	twcup98	1998	year	mame	exact
@@ -809,6 +883,8 @@ The Tin Star.mra	tinstar	1983	year	mame	exact
 The Tower (DECO).mra	ctower	1981	year	mame	exact
 The Tower of Druaga.mra	todruaga	1984	year	mame	exact
 Thunder Blade (upright).mra	thndrbld	1987	year	mame	exact
+Thunder Dragon 2 (9th Nov. 1993) [MD].mra	tdragon2	1993	year	mame	exact
+Thunder Dragon (8th Jan. 1992, unprotected) [MD].mra	tdragon	1991	year	mame	exact
 Thunder Fox (World, rev 1).mra	thundfox	1990	year	mame	exact
 Thunder Heroes (set 1).mra	theroes	2001	year	mame	exact
 Tiger Heli Bootleg.mra	tigerhb1	1985	year	mame	exact
@@ -818,6 +894,7 @@ Time Pilot '84 (Set 1).mra	tp84	1984	year	mame	exact
 Time Soldiers (US Rev 3) [MD].mra	timesold	1987	year	mame	exact
 Time Tunnel.mra	timetunl	1982	year	mame	exact
 TNKIII.mra	tnk3	1985	year	mame	exact
+Tom Tom Magic [MD].mra	tomagic	1997	year	mame	exact
 Toobin.mra	toobin	1988	year	mame	exact
 Tornado (DECO).mra	ctornado	1982	year	mame	exact
 Tournament Pro Golf (DECO).mra	cprogolf	1981	year	mame	exact
@@ -835,6 +912,7 @@ Turbo Tag (Prototype).mra	turbotag	1985	year	mame	exact
 Turkey Shoot - The Day They Took Over.mra	tshoot	1984	year	mame	exact
 Turtles.mra	turtles	1981	year	mame	exact
 Tutankham.mra	tutankhm	1982	year	mame	exact
+Twin Action [MD].mra	twinactn	1995	year	mame	exact
 TwinBee.mra	twinbee	1985	year	mame	exact
 TwinBee (Bubble System).mra	twinbeeb	1985	year	mra-fallback	fallback
 Two Tigers (Tron Conversion).mra	twotigerc	1984	year	mame	exact
@@ -844,8 +922,10 @@ Ultra Tank.mra	ultratnk	1978	year	mame	exact
 Undercover Cops (World).mra	uccops	1992	year	mame	exact
 UniWar S.mra	uniwars	1980	year	mame	exact
 Up'n Down.mra	upndown	1983	year	mame	exact
+US AAF Mustang (25th May. 1990) [MD].mra	mustang	1990	year	mame	exact
 V'Ball (US).mra	vball	1988	year	mame	exact
 Van-Van Car.mra	vanvan	1983	year	mame	exact
+Vandyke (Japan) [MD].mra	vandyke	1990	year	mame	exact
 Vanguard.mra	vanguard	1981	year	mame	exact
 Vapor Trail - Hyper Offence Formation (World revision 1).mra	vaportra	1989	year	mame	exact
 Vastar.mra	vastar	1983	year	mame	exact
@@ -958,6 +1038,7 @@ Ace Attacker (Japan, S16A) [FD1094 317-0060].mra	aceattaca	1988	year	mame	exact
 Action Fighter (World, S16A) [FD1089A 317-0018].mra	afighter	1986	year	mame	exact
 Adventure Quiz Capcom World 2 (Japan 920611).mra	cworld2j	1992	year	mame	exact
 Ajax.mra	ajax	1987	year	mame	exact
+Alcon (US).mra	alcon	1986	year	mame	exact
 Alex Kidd The Lost Stars (Set 2, World, S16A) [No Protection].mra	alexkidd	1986	year	mame	exact
 Alien Sector.mra	aliensec	1985	year	mame	exact
 Alien Storm (World, 2 Players) (FD1094 317-0154).mra	astorm	1990	year	mame	exact
@@ -976,6 +1057,7 @@ Bakutotsu Kijuutei.mra	bakutotu	1988	year	mame	exact
 Balloon Brothers.mra	ballbros	1992	year	mame	exact
 Battle Circuit (Europe 970319).mra	batcir	1997	year	mame	exact
 Bay Route (set 3, World) (FD1094 317-0116).mra	bayroute	1989	year	mame	exact
+Bells & Whistles (World, version L).mra	blswhstl	1991	year	mame	exact
 Big Karnak (ver. 1.0, checksum 1e38c94).mra	bigkarnk	1991	year	mame	exact
 Biomechanical Toy (ver. 1.0.1885, checksum 69f5e032).mra	biomtoy	1995	year	mame	exact
 Bionic Commando (Euro).mra	bionicc	1987	year	mame	exact
@@ -1078,6 +1160,7 @@ Karate Champ (US).mra	kchamp	1984	year	mame	exact
 Karnov (US, rev 6).mra	karnov	1987	year	mame	exact
 Kicker.mra	kicker	1985	year	mame	exact
 Knights of the Round (World 911127).mra	knights	1991	year	mame	exact
+Konami GT.mra	konamigt	1985	year	mame	exact
 Konami's Ping-Pong.mra	pingpong	1985	year	mame	exact
 Laser Ghost (World) (FD1094 317-0166).mra	lghost	1990	year	mame	exact
 Last Striker - Kyuukyoku no Striker.mra	kyustrkr	1989	year	mame	exact
@@ -1095,7 +1178,7 @@ Marvel Vs. Capcom Clash of Super Heroes (Europe 980123).mra	mvsc	1998	year	mame	
 Mega Man 2 The Power Fighters (USA 960708).mra	megaman2	1996	year	mame	exact
 Mega Man The Power Battle (CPS1, USA 951006).mra	megaman	1995	year	mame	exact
 Mega Twins (World 900619).mra	mtwins	1990	year	mame	exact
-Mega Zone (program code L).mra	megazone	1983	year	mame	exact
+Mega Zone (version L).mra	megazone	1983	year	mame	exact
 Meikyu Jima (Japan).mra	kikcubic	1988	year	mame	exact
 Mercs (World 900302).mra	mercs	1990	year	mame	exact
 Meta Fox.mra	metafox	1989	year	mame	exact
@@ -1110,6 +1193,7 @@ MX5000.mra	mx5000	1987	year	mame	exact
 N.Y. Captor (rev 2).mra	nycaptor	1985	year	mame	exact
 Narc (15kHz) (rev 7.00).mra	narc	1988	year	mame	exact
 Narc (rev 7.00).mra	narc	1988	year	mame	exact
+Nemesis (ROM version).mra	nemesis	1985	year	mame	exact
 Nemo (World 901130).mra	nemo	1990	year	mame	exact
 NeoGeo Pocket.mra	ngp	1998	year	mame	exact
 Night Warriors Darkstalkers' Revenge (Europe 950316).mra	nwarr	1995	year	mame	exact
@@ -1124,9 +1208,12 @@ Parodius Da! Shinwa kara Owarai e (World, set 1).mra	parodius	1990	year	mame	exa
 Passing Shot (World, 2 Players) (FD1094 317-0080).mra	passsht	1988	year	mame	exact
 Pirate Ship Higemaru.mra	higemaru	1984	year	mame	exact
 Pistol Daimyo no Bouken (Japan).mra	pistoldm	1990	year	mame	exact
+Plump Pop (Japan).mra	plumppop	1987	year	mame	exact
 Pnickies (Japan 940608).mra	pnickj	1994	year	mame	exact
 Pocket Gal (Japan).mra	pcktgal	1987	year	mame	exact
 Pokonyan! Balloon (Japan 940322).mra	pokonyan	1994	year	mame	exact
+Pole Position II (Japan).mra	polepos2	1983	year	mame	exact
+Pole Position (World).mra	polepos	1982	year	mame	exact
 Premier Soccer (ver EAB).mra	prmrsocr	1993	year	mame	exact
 Pro Tennis World Court (Japan).mra	wldcourt	1988	year	mame	exact
 Pro Yakyuu World Stadium (Japan).mra	ws	1988	year	mame	exact
@@ -1216,6 +1303,7 @@ Three Wonders (World 910520).mra	3wonders	1991	year	mame	exact
 Thunder Cross II (World).mra	thndrx2	1991	year	mame	exact
 Thunder Cross (set 1).mra	thunderx	1988	year	mame	exact
 Thunder Hoop (ver. 1, checksum 02a09f7d).mra	thoop	1992	year	mame	exact
+Tiger-Heli (US).mra	tigerh	1985	year	mame	exact
 Tiger Road (US).mra	tigeroad	1987	year	mame	exact
 Time Scanner (set 2, System 16B).mra	timescan	1987	year	mame	exact
 Toki (World, set 1).mra	toki	1989	year	mame	exact
